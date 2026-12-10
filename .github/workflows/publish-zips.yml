@@ -5,6 +5,8 @@ on:
     branches: [main]
     paths:
       - "images/**"
+      - ".github/scripts/publish_azurlane_zips.py"
+      - "tools/check.py"
       - "tools/publish_work_zips.py"
       - ".github/workflows/publish-zips.yml"
   workflow_dispatch:
@@ -24,9 +26,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.x"
-      - name: Build work ZIPs
-        run: python3 tools/publish_work_zips.py --out out/work-zips
-      - name: Publish to downloads release
+      - name: Build and publish both Azur Lane ZIPs
         env:
           GH_TOKEN: ${{ github.token }}
-        run: python3 tools/publish_work_zips.py --out out/work-zips --publish-only
+        run: python3 .github/scripts/publish_azurlane_zips.py --publish

@@ -53,9 +53,14 @@ examples/作品模板/00-角色清单.md
 
 ## 手机下载
 
-打开本仓库的 [图片下载](https://github.com/cjhkcjgk3-sys/character-image-staging-azurlane/releases/tag/downloads) 页面，点要下的作品即可，例如碧蓝航线是 `azur-lane.zip`。页面上有中文作品名和英文文件名的对照。图片有更新时，这个页面会自动换成最新的包。
+打开本仓库的 [图片下载](https://github.com/cjhkcjgk3-sys/character-image-staging-azurlane/releases/tag/downloads) 页面，按需选择：
 
-下好后，在小说自动生成器的批量写卡里「导入作品 ZIP」，再用「📋 从清单添加到名单」勾选角色。压缩包上限 1 GB。
+- **仅本体立绘**（`azur-lane-portraits.zip`）：包含完整角色清单和已收集的本体立绘，适合日常批量写卡。
+- **本体立绘＋皮肤**（`azur-lane.zip`）：包含角色清单、皮肤清单和已收集的两类图片，需要皮肤时选这个包。
+
+图片更新后，发布流程会更新两个包。
+
+下好后，在酒馆工作台的「角色卡批量」里选择「导入作品 ZIP」，再用「📋 从清单添加到名单」勾选角色。压缩包上限 1 GB。
 
 若只想自己打包某个文件夹，也可用 [download-directory](https://download-directory.github.io/?url=https://github.com/cjhkcjgk3-sys/character-image-staging-azurlane/tree/main/images/%E7%A2%A7%E8%93%9D%E8%88%AA%E7%BA%BF) 或本地 `zip -r 碧蓝航线.zip images/碧蓝航线`。不必等清单全部勾选，可先打包已有图片。
 
@@ -63,7 +68,7 @@ examples/作品模板/00-角色清单.md
 
 小说自动生成器 1.13 起支持作品 ZIP 图片库（1.15.1 为当前版本）：
 
-1. 打开本仓库的 [图片下载](https://github.com/cjhkcjgk3-sys/character-image-staging-azurlane/releases/tag/downloads) 页面，把要导入的作品 ZIP 下到手机（清单已打在包里；压缩后上限 1 GB）。
+1. 打开本仓库的 [图片下载](https://github.com/cjhkcjgk3-sys/character-image-staging-azurlane/releases/tag/downloads) 页面，把仅本体立绘包或本体立绘＋皮肤包下载到手机（角色清单已打在包里；压缩后上限 1 GB）。
 2. 在生成器的批量写卡里“导入作品 ZIP”。导入只读目录并生成小缩略图，原图在点开或发送时才读取。
 3. 点“📋 从清单添加到名单”，勾选角色后“➕ 加入名单”，名字按清单原样加入，重复的自动跳过。生成角色卡默认只用本体立绘；角色选择器只显示角色清单；皮肤图片仍可按完整名称指定。
 4. 名单每行左边是名字、右边是缩略图：有缩略图＝有图，虚线空框＝无图，“?”＝多张候选无法确定。点缩略图看大图。
